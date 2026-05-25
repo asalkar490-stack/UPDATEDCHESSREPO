@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ChessApp (Maven)",
+            "request": "launch",
+            "mainClass": "GUI.ChessApp",
+            "projectName": "chess"
+        }
+    ]
+}
